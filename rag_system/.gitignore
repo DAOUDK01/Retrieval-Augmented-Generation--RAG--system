@@ -1,0 +1,9 @@
+# Environment files
+.env
+
+# Bytecode caches
+__pycache__/
+*.pyc
+
+# Vector store artifacts
+/data/vector_store/
